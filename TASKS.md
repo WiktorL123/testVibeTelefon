@@ -6,5 +6,5 @@ Acceptance criteria:
 - Invalid arguments exit nonzero with a helpful message.
 - unittest tests cover both operations and CLI behavior; python -m unittest discover -v passes.
 - Developer implements; reviewer independently checks the diff and tests.
-- Report actual agent invocation evidence and stop for approval.
+- Report actual agent invocation evidence and pause for human approval. After approval, the main session commits and pushes the task branch and opens a pull request as described in docs/WORKFLOW.md.
 No external dependencies, deployment or merge.
